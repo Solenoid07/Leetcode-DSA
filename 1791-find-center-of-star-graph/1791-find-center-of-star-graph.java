@@ -1,5 +1,10 @@
 class Solution {
-    public int findCenter(int[][] A) {
-        return A[0][0] == A[1][0] || A[0][0] == A[1][1] ? A[0][0] : A[0][1];
+    public int findCenter(int[][] edges) {
+        int a = edges[0][0];
+        int b = edges[0][1];
+
+        if (a == edges[1][0] || a == edges[1][1]) return a;
+
+        return b;
     }
 }
